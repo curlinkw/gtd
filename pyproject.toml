@@ -55,7 +55,7 @@ lint.ignore = [
 known-first-party = [
     "gtd",
     "gtd_core",
-    "gtd_cli",
+    "gtd_toolkit",
 ]
 
 [tool.ruff.format]
@@ -74,7 +74,7 @@ explicit_package_bases = true
 mypy_path = [
     "libs/gtd",
     "libs/gtd-core",
-    "libs/gtd-cli"
+    "libs/gtd-toolkit"
 ]
 
 [tool.pytest.ini_options]

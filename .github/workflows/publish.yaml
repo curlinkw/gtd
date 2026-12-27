@@ -11,7 +11,7 @@ on:
         type: choice
         options:
           - gtd-core
-          - gtd-cli
+          - gtd-toolkit
       use_testpypi:
         description: 'Publish to TestPyPI instead of PyPI'
         required: false
