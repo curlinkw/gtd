@@ -51,4 +51,4 @@ jobs:
       - name: MyPy (full strict type checking)
         run: |
           uv run mypy --python-executable libs/gtd-core/.venv/bin/python libs/gtd-core && \
-          uv run mypy --python-executable libs/gtd-cli/.venv/bin/python libs/gtd-cli && \
+          uv run mypy --python-executable libs/gtd-cli/.venv/bin/python libs/gtd-cli
