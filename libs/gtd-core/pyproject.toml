@@ -6,4 +6,6 @@ build-backend = "hatchling.build"
 name = "gtd-core"
 version = "0.1.17"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
